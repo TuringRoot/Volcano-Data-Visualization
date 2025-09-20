@@ -1,0 +1,27 @@
+name,country,latitude,longitude,elevation,status
+Etna,Italy,37.7481,15.0049,3329,Active
+Vesuvius,Italy,40.8214,14.4265,1281,Active
+Stromboli,Italy,38.7890,15.2130,924,Active
+Kilauea,USA,19.421,-155.287,1247,Active
+Mauna Loa,USA,19.475,-155.608,4169,Active
+Eyjafjallajökull,Iceland,63.633,-19.62,1651,Active
+Mount Fuji,Japan,35.3606,138.7274,3776,Dormant
+Mount St. Helens,USA,46.1912,-122.1944,2549,Active
+Mount Merapi,Indonesia,-7.5407,110.4461,2930,Active
+Mount Pinatubo,Philippines,15.1425,120.349,1486,Dormant
+Mount Kilimanjaro,Tanzania,-3.0674,37.3556,5895,Dormant
+Mount Elbrus,Russia,43.3499,42.4453,5642,Dormant
+Mount Erebus,Antarctica,-77.529,167.160,3794,Active
+Mount Rainier,USA,46.8523,-121.7603,4392,Dormant
+Mount Agung,Indonesia,-8.3421,115.5083,3031,Active
+Popocatépetl,Mexico,19.023,-98.622,5426,Active
+Mount Pelee,Martinique,14.809,-61.165,1397,Active
+Mount Tambora,Indonesia,-8.25,118.0,2850,Dormant
+Mount Taal,Philippines,14.0026,120.9938,311,Active
+Mount Cotopaxi,Ecuador,-0.6808,-78.437,5897,Active
+Mount Aconcagua,Argentina,-32.6532,-70.0109,6961,Dormant
+Mount Mayon,Philippines,13.2575,123.6851,2463,Active
+Mount Nyiragongo,DR Congo,-1.5167,29.2494,3470,Active
+Mount Galeras,Colombia,1.221,-77.358,4276,Active
+Mount Teide,Spain,28.2724,-16.6425,3718,Dormant
+
